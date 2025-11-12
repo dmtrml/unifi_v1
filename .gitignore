@@ -1,0 +1,33 @@
+# Node
+node_modules/
+dist/
+.tmp/
+.DS_Store
+npm-debug.log*
+
+# Env
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+apps/**/.env
+
+# Next.js
+.next/
+out/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+android/
+ios/
+
+# Build artifacts
+coverage/
+logs/
+*.log
+
+# Editor
+.vscode/
+.idea/

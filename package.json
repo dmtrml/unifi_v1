@@ -1,0 +1,21 @@
+{
+  "name": "unifi-gpt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Monorepo for the UniFi personal finance prototype (web, mobile, api).",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w @unifi/web",
+    "dev:mobile": "npm run start -w @unifi/mobile",
+    "dev:api": "npm run start:dev -w @unifi/api",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "format": "npm run format --workspaces --if-present",
+    "postinstall": "npm run build -w @unifi/types"
+  },
+  "license": "MIT"
+}
